@@ -13,6 +13,8 @@
   - Plugins & Macros
     - [Plugins](https://github.com/imbateam-gg/titan-reactor/wiki/Plugins)
     - [Macros](https://github.com/imbateam-gg/titan-reactor/wiki/Macro-System)
+    - Sandbox
+    - Security
     
 
   
