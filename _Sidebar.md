@@ -1,3 +1,11 @@
 - [Code Architecture](https://github.com/imbateam-gg/titan-reactor/wiki/Code-Architecture)
-  - [Plugin System](https://github.com/imbateam-gg/titan-reactor/wiki/Plugin-System)
-  - [Macro System](https://github.com/imbateam-gg/titan-reactor/wiki/Macro-System)
+  - [Build System](https://github.com/imbateam-gg/titan-reactor/wiki/Build)
+  - Core
+    - Scenes
+    - Assets
+    - Composers
+
+  - Plugins & Macros
+    - [Plugins](https://github.com/imbateam-gg/titan-reactor/wiki/Plugins)
+    - [Macros](https://github.com/imbateam-gg/titan-reactor/wiki/Macro-System)
+    - [GameTimeAPI](https://github.com/imbateam-gg/titan-reactor/wiki/GameTimeAPI)
