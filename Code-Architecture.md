@@ -13,6 +13,8 @@ These components are implicit in the design:
 > Once all assets are loaded, the game must be run! The core kickoff is in `game-scene` and `world-composer`. Where `game-scene` is the common API for the map and replay scenes, `world-composer` is the "engine" used by game-scene.
 - Asset Management
 > Global assets include things like DAT data (bwDat), and anim/grp files. Map textures etc. are regenerated on load and not cached. Key components are `assets.ts` for loading, `game-store` for read/write.
+- OpenBW
+> We use a WASM openbw build and map over the heap memory. See `openbw.ts` and `openbw-composer`. The structures that map over openbw can be found in `buffer-view` folder. These are used by the various composers, particularly `scene-composer`.
 - Global Events
 > Global events include system-type events, user menu actions like load replay, or macro and plugin events. See `global-events.ts`.
 - World Events
