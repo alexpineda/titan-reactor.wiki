@@ -1,2 +1,3 @@
 - [Code Architecture](https://github.com/imbateam-gg/titan-reactor/wiki/Code-Architecture)
   - [Plugin System](https://github.com/imbateam-gg/titan-reactor/wiki/Plugin-System)
+  - [Macro System](https://github.com/imbateam-gg/titan-reactor/wiki/Macro-System)
