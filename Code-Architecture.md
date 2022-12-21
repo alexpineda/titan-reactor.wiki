@@ -1,5 +1,8 @@
 Please use the sidebar for more information. The following is a rough overview of the implicit design over the overall system:
 
+- Bootup
+> Electron `main/index.ts`, settings loading, browser window creation and running `titan-reactor.ts`
+
 - Scene Management
 > Loading scene -> Home Page -> (once user loads a map or replay) -> Interstitial Scene -> Replay Scene or Map Scene
 
