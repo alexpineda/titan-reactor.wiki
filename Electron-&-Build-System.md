@@ -17,5 +17,6 @@
 > `create-app-menu.ts`
 - acting as a window message passing intermediary
 > `relay.ts`
+> This is primarily used by the command center to send messages to the main application.
 - handling IPC messages for some of the above
 > `register-ipc-handlers` folder
