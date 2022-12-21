@@ -1,6 +1,4 @@
-I will do my best to document the non-obvious parts here. 
-
-These components are implicit in the design:
+Please use the sidebar for more information. The following is a rough overview of the implicit design over the overall system:
 
 - Scene Management
 > Loading scene -> Home Page -> (once user loads a map or replay) -> Interstitial Scene -> Replay Scene or Map Scene
