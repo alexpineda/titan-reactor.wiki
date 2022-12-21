@@ -16,5 +16,6 @@
 - creating the menu
 > `create-app-menu.ts`
 - acting as a window message passing intermediary
+> `relay.ts`
 - handling IPC messages for some of the above
 > `register-ipc-handlers` folder
