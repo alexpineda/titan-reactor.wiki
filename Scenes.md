@@ -1,4 +1,4 @@
-Scenes in Titan Reactor are areas of logic that setup a particular game loop or process. They are "unaware" of other scenes. See [renderer/scenes](https://github.com/imbateam-gg/titan-reactor/tree/dev/src/renderer/scenes) for code. All scenes are loaded and transitioned using the `scene-store`.
+Scenes in Titan Reactor are areas of logic that setup a particular game loop or process. They are "unaware" of other scenes. See [`renderer/scenes`](https://github.com/imbateam-gg/titan-reactor/tree/dev/src/renderer/scenes) for code. All scenes are loaded and transitioned using the [`scene-store`](https://github.com/imbateam-gg/titan-reactor/blob/dev/src/renderer/stores/scene-store.ts).
 
 The scenes in Titan Reactor:
 
