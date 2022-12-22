@@ -3,7 +3,7 @@
     - Runtime Server
 
   - Core
-    - [Scenes](https://github.com/imbateam-gg/titan-reactor/wiki/World-Composer)
+    - [Scenes](https://github.com/imbateam-gg/titan-reactor/wiki/Scenes)
     - Assets
     - Composers
       - [World Composer](https://github.com/imbateam-gg/titan-reactor/wiki/World-Composer)
