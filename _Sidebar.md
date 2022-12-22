@@ -1,5 +1,5 @@
 - [Code Architecture](https://github.com/imbateam-gg/titan-reactor/wiki/Code-Architecture)
-  - [Build System](https://github.com/imbateam-gg/titan-reactor/wiki/Build)
+  - [Electron & Build System](https://github.com/imbateam-gg/titan-reactor/wiki/Electron-&-Build-System)
     - Runtime Server
 
   - Core
