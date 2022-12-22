@@ -8,10 +8,16 @@
     - Composers
       - World Composer
       - Input Composer
+      - Surface Composer
       - Scene Composer
+      - Commands Composer
       - OpenBW Composer
       - Overlay Composer
+      - Gameloop Composer
+      - ViewController Composer
+      - Postprocessing Composer
     - Global Events
+    - Sandbox Api
 
   - Settings
 
