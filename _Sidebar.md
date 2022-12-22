@@ -4,6 +4,7 @@
 
   - Core
     - [Scenes](https://github.com/imbateam-gg/titan-reactor/wiki/Scenes)
+    - Stores
     - Assets
     - Composers
       - [World Composer](https://github.com/imbateam-gg/titan-reactor/wiki/World-Composer)
