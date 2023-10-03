@@ -10,5 +10,7 @@ Game Loop Composer - Simple wrapper to start/stop the animation frames. Ensures 
 
 Surface Composer - Creates and configures the game surface dimensions, handles window resizing events, and exposes an API for interacting with the surface, such as toggling pointer lock and checking if the pointer lock is lost.
 
+ViewControllerComposer - The Scene Controller plugin is responsible for managing the game viewports. This composer helps activate those plugins, as well as update the viewports and their orbiting camera controls.
+
 
 
