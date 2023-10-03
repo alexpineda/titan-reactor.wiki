@@ -6,7 +6,7 @@
     - [Scenes](https://github.com/imbateam-gg/titan-reactor/wiki/Scenes)
     - Stores
     - Assets
-    - Composers
+    - [Composers](https://github.com/imbateam-gg/titan-reactor/wiki/Composers)
       - [World Composer](https://github.com/imbateam-gg/titan-reactor/wiki/World-Composer)
       - Input Composer
       - Surface Composer
